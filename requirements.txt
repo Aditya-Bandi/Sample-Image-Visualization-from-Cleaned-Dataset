@@ -1,7 +1,0 @@
-streamlit
-streamlit-drawable-canvas
-tensorflow
-opencv-python
-numpy
-pillow
-scikit-learn
